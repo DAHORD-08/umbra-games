@@ -1,0 +1,6 @@
+AuthGroupFile /dev/null
+AuthType Basic
+AuthUserFile /home/ajnwmvnl/domains/umbra-games.x10.mx/.htpasswd/public_html/umbra-games-update-mail/.htpasswd
+AuthName "UpdateSendMail"
+require valid-user
+ErrorDocument 401 "Unauthorized Access"
