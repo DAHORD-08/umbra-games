@@ -1,0 +1,32 @@
+# Secrets
+config.php
+.env
+.env.*
+
+# Dépendances (réinstallées avec Composer)
+vendor/
+
+# Éditeur et système
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Fichiers propres à l'hébergeur
+.well-known/
+cgi-bin/
+
+# Tests, logs, sauvegardes
+test-mail.php
+*.log
+error_log
+*.zip
+*.bak
+*.old
+backup*.sql
+*.dump.sql
+
+# Autres fichiers à ignorer
+shema.sql
+umbra-games-update-mail/
+sitemap.xml
+robots.txt
