@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "public": "public",
+    "redirects": [
+      { "source": "**", "destination": "https://umbra-games.x10.mx/", "type": 301 }
+    ]
+  }
+}
