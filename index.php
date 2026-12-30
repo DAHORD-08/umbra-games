@@ -231,11 +231,11 @@ function fetchTopScores($pdo, $column)
                 <span class="tooltip">GitHub</span>
             </a>
             <a href="https://killian-le-hir.web.app/" aria-label="Portfolio" class="social-link">
-                <i class="fab fa-portfolio"></i>
+                <i class="fas fa-user-tie"></i>
                 <span class="tooltip">Portfolio</span>
             </a>
         </div>
-        <p class="footer-text">UMBRA PROTOCOL &copy; 2026 // SESSION_TERMINATED</p>
+        <p class="footer-text">UMBRA PROTOCOL &copy; 2027 // SESSION_TERMINATED</p>
     </footer>
 
     <script src="index.js?v=<?= time() ?>"></script>
