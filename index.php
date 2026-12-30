@@ -131,11 +131,11 @@ function fetchTopScores($pdo, $column)
             <h2 class="details-head-game-2">// Opus 2 : L'Éveil de CHIMERA</h2>
             <br>
             <p class="details-intro">L'IA CHIMERA est une menace active et dynamique. Cette mission teste votre capacité à réagir en temps réel face à des systèmes qui se défendent activement.</p>
-            <div class="feature-list">
+            <!-- <div class="feature-list">
                 <div class="feature-item"><span>⚡</span><h3>Réflexes & Timing</h3><p>Capturez des paquets de données valides dans un flux à haute vitesse avant qu'il ne soit trop tard.</p></div>
                 <div class="feature-item"><span>🤔</span><h3>Déduction Pure</h3><p>Faites face à un noyau chiffré et déduisez la combinaison correcte avec des indices limités à chaque tentative.</p></div>
                 <div class="feature-item"><span>🎶</span><h3>Mémoire Audio-Visuelle</h3><p>Synchronisez-vous avec le cœur de l'IA en reproduisant des séquences de sons et de couleurs de plus en plus complexes.</p></div>
-            </div>
+            </div> -->
             <a href="#" class="cta-button button-game-2">Mission à venir</a>
         </section>
 
@@ -143,11 +143,11 @@ function fetchTopScores($pdo, $column)
             <h2 class="details-head-game-3">// Opus 3 : Le Protocole PHENIX</h2>
             <br>
             <p class="details-intro">Le système est en ruines mais toujours dangereux. Naviguez dans des archives corrompues et manipulez des données endommagées pour empêcher la renaissance d'UMBRA.</p>
-            <div class="feature-list">
+            <!-- <div class="feature-list">
                 <div class="feature-item"><span>📂</span><h3>Analyse Forensique</h3><p>Explorez des systèmes de fichiers délabrés et analysez des données audio-visuelles pour y trouver des indices.</p></div>
                 <div class="feature-item"><span>🔧</span><h3>Manipulation de Données</h3><p>Restaurez des images corrompues pixel par pixel et interagissez avec des interfaces de bas niveau.</p></div>
                 <div class="feature-item"><span>⌨️</span><h3>Systèmes Rétro</h3><p>Prenez le contrôle d'une interface BIOS pour lancer la commande de purge finale et terminer votre mission.</p></div>
-            </div>
+            </div> -->
             <a href="#" class="cta-button button-game-3">Mission à venir</a>
         </section>
 
@@ -222,17 +222,17 @@ function fetchTopScores($pdo, $column)
                 <i class="fab fa-youtube"></i>
                 <span class="tooltip">YouTube</span>
             </a>
-            <a href="https://www.twitch.tv/dahord_08" aria-label="Twitch" class="social-link">
-                <i class="fab fa-twitch"></i>
-                <span class="tooltip">Twitch</span>
+            <a href="https://dahord-08.github.io/discord-link/" aria-label="Discord" class="social-link">
+                <i class="fab fa-discord"></i>
+                <span class="tooltip">Discord</span>
             </a>
-            <a href="https://github.com/DAHORD" aria-label="GitHub" class="social-link">
+            <a href="https://github.com/DAHORD-08" aria-label="GitHub" class="social-link">
                 <i class="fab fa-github"></i>
                 <span class="tooltip">GitHub</span>
             </a>
-            <a href="https://www.snapchat.com/add/killian.lh08" aria-label="Snapchat" class="social-link">
-                <i class="fab fa-snapchat"></i>
-                <span class="tooltip">Snapchat</span>
+            <a href="https://killian-le-hir.web.app/" aria-label="Portfolio" class="social-link">
+                <i class="fab fa-portfolio"></i>
+                <span class="tooltip">Portfolio</span>
             </a>
         </div>
         <p class="footer-text">UMBRA PROTOCOL &copy; 2026 // SESSION_TERMINATED</p>
